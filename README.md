@@ -47,22 +47,30 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,393 · **Forks**: 153 · **Open issues**: 158 · **Contributors**: 59
+- **Stars**: 1,394 · **Forks**: 153 · **Open issues**: 158 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 146 · **Open PRs**: 10 · **Closed issues**: 150 · **Open issues**: 8 · **Commits**: 624
+- **Releases**: 27 · **Merged PRs**: 146 · **Open PRs**: 11 · **Closed issues**: 150 · **Open issues**: 8 · **Commits**: 624
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 1 | 2 | 0 | 0 | 1 |
-| last60d | 2026-10-01 | 0 | 2 | 3 | 0 | 0 | 2 |
-| 90d | 2026-09-01 | 0 | 3 | 3 | 0 | 0 | 3 |
-| last180d | 2026-06-03 | 1 | 10 | 8 | 1 | 0 | 12 |
-| 360d | 2025-12-05 | 2 | 14 | 9 | 2 | 1 | 24 |
-| last720d | 2024-12-10 | 3 | 19 | 10 | 6 | 2 | 26 |
+| 30d | 2026-11-01 | 0 | 1 | 3 | 0 | 0 | 1 |
+| last60d | 2026-10-02 | 0 | 2 | 4 | 0 | 0 | 2 |
+| 90d | 2026-09-02 | 0 | 3 | 4 | 0 | 0 | 3 |
+| last180d | 2026-06-04 | 1 | 10 | 9 | 1 | 0 | 12 |
+| 360d | 2025-12-06 | 2 | 14 | 10 | 2 | 1 | 24 |
+| last720d | 2024-12-11 | 3 | 19 | 11 | 6 | 2 | 26 |
+
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/webtorrent-cli). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `6.0.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +81,4 @@ Install metadata for webtorrent-cli lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:45:38Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:53:53Z._
